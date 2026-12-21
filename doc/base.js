@@ -21,6 +21,7 @@ const BaseExample = () => {
           <FileType type="rar" />
           <FileType type="svg" />
           <FileType type="txt" />
+          <FileType type="webp" />
           <FileType type="xls" />
           <FileType type="xlsx" />
           <FileType type="zip" />
@@ -35,6 +36,14 @@ const BaseExample = () => {
           <FileType type="aac" />
           <FileType type="flac" />
           <FileType type="MP3" />
+        </Space>
+      </div>
+      <div>
+        <div style={{ marginBottom: 12, fontWeight: 'bold' }}>别名（jpeg 共用 jpg 图标）：</div>
+        <Space wrap>
+          <FileType type="jpg" />
+          <FileType type="jpeg" />
+          <FileType type="JPEG" />
         </Space>
       </div>
       <div>

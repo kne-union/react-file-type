@@ -14,6 +14,7 @@ import RarIcon from './rar';
 import SvgIcon from './svg';
 import TxtIcon from './txt';
 import UnknowIcon from './unknow';
+import WebpIcon from './webp';
 import XlsIcon from './xls';
 import XlsxIcon from './xlsx';
 import ZipIcon from './zip';
@@ -35,6 +36,7 @@ export default {
   "svg":SvgIcon,
   "txt":TxtIcon,
   "unknow":UnknowIcon,
+  "webp":WebpIcon,
   "xls":XlsIcon,
   "xlsx":XlsxIcon,
   "zip":ZipIcon
