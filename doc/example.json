@@ -3,8 +3,23 @@
   "list": [
     {
       "title": "基本用法",
-      "description": "支持19种文件格式，包括：doc | docx | gif | html | jpg | md | mp3 | mp4 | pdf | png | ppt | pptx | rar | svg | txt | xls | xlsx | zip",
+      "description": "支持20种文件格式，包括：doc | docx | gif | html | jpg | md | mp3 | mp4 | pdf | png | ppt | pptx | rar | svg | txt | webp | xls | xlsx | zip，jpeg 与 jpg 共用图标",
       "code": "./base.js",
+      "scope": [
+        {
+          "name": "fileType",
+          "packageName": "@kne/current-lib_react-file-type"
+        },
+        {
+          "name": "space",
+          "packageName": "antd/lib/space"
+        }
+      ]
+    },
+    {
+      "title": "扩展文件类型",
+      "description": "通过 preset 注册 glb 图标，并把 gltf 映射到 glb、log 映射到 txt",
+      "code": "./preset.js",
       "scope": [
         {
           "name": "fileType",

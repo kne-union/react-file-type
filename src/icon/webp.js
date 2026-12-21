@@ -1,0 +1,5 @@
+import * as React from "react";
+
+const WebpIcon = props => <svg className="icon" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" {...props}><path d="M793.6 0H152a152 152 0 0 0-152 152v720a152 152 0 0 0 152 152h720a152 152 0 0 0 152-152V256l-230.4-256z" fill="#EAEAEA" /><path d="M793.6 0l172.8 192 57.6 64h-153.6a76.8 76.8 0 0 1-76.8-76.8V0z" fill="#434854" /><path d="M704 832a32 32 0 0 1-32 32H32a32 32 0 0 1-32-32V480a32 32 0 0 1 32-32h640a32 32 0 0 1 32 32z" fill="#BAF1CD" /><path d="M64 560l36 192 36-128 36 128 36-192M336 560H256v192h80M256 656h64M384 560v192h64a48 48 0 0 0 0-96H384M384 656h56a48 48 0 0 0 0-96H384M528 752V560h48a48 48 0 0 1 0 96H528" fill="none" stroke="#FFFFFF" strokeWidth={32} strokeLinecap="round" strokeLinejoin="round" /></svg>;
+
+export default WebpIcon;
